@@ -1,0 +1,34 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "make",
+			"targetName": "all",
+			"makeFileRelativePath": "Makefile",
+			"problemMatcher": [],
+			"label": "make: all",
+			"detail": "./Makefile",
+			"group": {
+				"kind": "build",
+				"isDefault": true
+			},
+			"args": [
+				"-j12",
+				"O=build_dir"
+			]
+		},
+		{
+			"type": "make",
+			"targetName": "compile_commands.json",
+			"makeFileRelativePath": "Makefile",
+			"group": "build",
+			"problemMatcher": [],
+			"label": "make: compile_commands.json",
+			"detail": "./Makefile",
+			"args": [
+				"-j12",
+				"O=build_dir"
+			]
+		}
+	]
+}
