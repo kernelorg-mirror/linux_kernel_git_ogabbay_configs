@@ -3382,7 +3382,7 @@ CONFIG_DUMMY_CONSOLE_ROWS=25
 # end of Console display driver support
 # end of Graphics support
 
-CONFIG_ACCEL=m
+CONFIG_DRM_ACCEL=m
 CONFIG_ACCEL_DUMMY=m
 CONFIG_SOUND=y
 CONFIG_SND=y
