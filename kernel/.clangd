@@ -1,2 +1,2 @@
 CompileFlags:
-  Remove: [-mpreferred-stack-boundary=3, -mindirect-branch=thunk-extern, -mindirect-branch-register, -mfunction-return=thunk-extern, -fconserve-stack, -mindirect-branch-cs-prefix, -fno-allow-store-data-races, -mrecord-mcount]
+  Remove: [-mpreferred-stack-boundary=3, -mindirect-branch=thunk-extern, -mindirect-branch-register, -mfunction-return=thunk-extern, -fconserve-stack, -mindirect-branch-cs-prefix, -fno-allow-store-data-races, -mrecord-mcount, -fno-var-tracking-assignments, -flive-patching=inline-clone]
